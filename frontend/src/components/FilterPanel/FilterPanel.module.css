@@ -1,0 +1,115 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.selectWrap,
+.searchWrap {
+  position: relative;
+  min-width: 0;
+}
+
+.select,
+.search {
+  box-sizing: border-box;
+  width: 100%;
+  height: 44px;
+  border: 1px solid rgba(29, 30, 33, 0.1);
+  border-radius: 60px;
+  background-color: var(--white);
+  font-size: 12px;
+  line-height: 1.5;
+  transition: border-color 0.2s;
+}
+
+.select {
+  padding: 0 44px 0 18px;
+  cursor: pointer;
+  appearance: none;
+}
+
+.select:has(option[value=""]:checked) {
+  color: rgba(29, 30, 33, 0.4);
+}
+
+.search {
+  padding: 0 44px 0 18px;
+}
+
+.search::placeholder {
+  color: rgba(29, 30, 33, 0.4);
+}
+
+.select:hover,
+.search:hover,
+.select:focus,
+.search:focus {
+  border-color: var(--green);
+  outline: none;
+}
+
+.selectIcon,
+.searchIcon {
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  width: 16px;
+  height: 16px;
+}
+
+.selectIcon {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+.searchIcon {
+  transform: translateY(-50%);
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 116px;
+  height: 44px;
+  border-radius: 60px;
+  background-color: var(--green);
+  color: var(--white);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.28571;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: var(--darkgreen);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--darkgreen);
+  outline-offset: 3px;
+}
+
+.buttonIcon {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+}
+
+@media (min-width: 768px) {
+  .form {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .selectWrap {
+    width: 214px;
+  }
+
+  .searchWrap {
+    width: 224px;
+  }
+}

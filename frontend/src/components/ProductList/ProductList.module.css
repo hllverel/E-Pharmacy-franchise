@@ -1,0 +1,19 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 32px 13px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .list {
+    gap: 40px 21px;
+  }
+}

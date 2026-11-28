@@ -1,0 +1,75 @@
+.tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.tab {
+  cursor: pointer;
+}
+
+.underline {
+  border-bottom: 1px solid rgba(29, 30, 33, 0.12);
+}
+
+.underline .tab {
+  position: relative;
+  padding: 12px 10px 14px;
+  color: rgba(29, 30, 33, 0.5);
+  font-size: 14px;
+  line-height: 1.5;
+  transition: color 0.2s;
+}
+
+.underline .tab:hover,
+.underline .active {
+  color: var(--text);
+}
+
+.underline .active::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background-color: var(--green);
+}
+
+/* .pill {
+  gap: 8px;
+}
+
+.pill .tab {
+  padding: 8px 25px;
+  border-radius: 999px;
+  background-color: rgba(89, 177, 122, 0.1);
+  color: #59b17a;
+  font-size: 14px;
+  line-height: 1.5;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.pill .tab:not(.active):hover {
+  background-color: rgba(89, 177, 122, 0.2);
+}
+
+.pill .active {
+  background-color: #59b17a;
+  color: #fff;
+} */
+
+@media (min-width: 768px) {
+  .underline .tab {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .underline .tab,
+  .pill .tab {
+    transition: none;
+  }
+}

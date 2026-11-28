@@ -31,12 +31,15 @@ export default function ProductCard({ product, variant, isPending, onEdit, onDel
   className={styles.image}
 />
       </div>
+
       <div className={styles.info}>
         <div className={styles.titleRow}>
           <p className={styles.name}>{product.name}</p>
           <p className={styles.price}>{formatPrice(product.price)}</p>
         </div>
+
         {product.suppliers && <p className={styles.supplier}>{product.suppliers}</p>}
+        
         <div className={styles.actions}>
           {variant === 'store' ? (
             <>
