@@ -1,5 +1,5 @@
 .nav {
-  padding: 40px 20px;
+  padding: 40px 20px 0 20px;
 }
 
 .list {
@@ -57,7 +57,7 @@
 
 @media (min-width: 765px) {
   .nav {
-    padding: 60px;
+    padding: 60px 60px 0 60px;
   }
 
   .list {

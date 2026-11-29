@@ -46,21 +46,23 @@
 @media (min-width: 1440px) {
   .list {
     flex-direction: row;
-    gap: 40px;
+    gap: 8px;
   }
 
   .list::after {
-    display: none;
+    height: 8px;
+    width: 100%;
   }
 
   .list li {
     border-radius: 24px;
-    padding: 0;
-    height: 30px;
-    background: none;
+    padding: 8px 8px;
+    height: 46px;
+    background: var(--white);
   }
 
   .link {
     padding: 8px 23px;
+    height: 30px;
   }
 }

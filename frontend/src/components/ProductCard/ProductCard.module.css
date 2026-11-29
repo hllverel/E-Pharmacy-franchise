@@ -23,6 +23,10 @@
   border-radius: 20px;
   background: var(--white);
   padding: 20px;
+  height: 135px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .titleRow {
@@ -42,7 +46,6 @@
 
 .supplier {
   font-size: 12px;
-  margin-bottom: 17px;
 }
 
 .actions {

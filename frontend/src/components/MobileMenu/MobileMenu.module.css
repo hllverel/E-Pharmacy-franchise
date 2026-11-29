@@ -43,15 +43,15 @@
   position: absolute;
   bottom: 40px;
   border: 1px solid rgba(241, 241, 241, 0.5);
-    border-radius: 60px;
-    width: 107px;
-    height: 40px;
-    text-align: center;
-    font-family: var(--font-family);
-    font-weight: 400;
-    font-size: 14px;
-    line-height: 100%;
-    color: #f1f1f1;
+  border-radius: 60px;
+  width: 107px;
+  height: 40px;
+  text-align: center;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  color: #f1f1f1;
 }
 
 .logout:hover {
@@ -72,8 +72,8 @@
 
   .logout {
     width: 115px;
-height: 44px;
-bottom: 64px;
+    height: 44px;
+    bottom: 64px;
   }
 }
 
@@ -98,12 +98,5 @@ bottom: 64px;
   }
   to {
     opacity: 1;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .backdrop,
-  .panel {
-    animation: none;
   }
 }

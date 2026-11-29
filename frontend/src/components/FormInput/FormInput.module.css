@@ -40,3 +40,10 @@
   font-size: 12px;
   margin-top: 4px;
 }
+
+@media (min-width: 768px) {
+  .field {
+    min-width: 200px;
+    max-width: 323px;
+  }
+}
