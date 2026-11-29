@@ -1,0 +1,81 @@
+.nav {
+  padding: 40px 20px;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+}
+
+.prev,
+.pages,
+.next {
+  display: flex;
+  gap: 4px;
+}
+
+.control,
+.page,
+.dots {
+  width: 35px;
+  height: 35px;
+  border-radius: 100%;
+  border: 1px solid rgba(29, 30, 33, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.28571;
+  cursor: pointer;
+}
+
+.control:disabled {
+  border: 1px solid rgba(29, 30, 33, 0.05);
+  cursor: default;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.control:disabled .icon {
+  color: rgba(29, 30, 33, 0.5);
+}
+
+.flip {
+  transform: rotate(180deg);
+}
+
+.active {
+  background: var(--green);
+  color: var(--white);
+}
+
+@media (min-width: 765px) {
+  .nav {
+    padding: 60px;
+  }
+
+  .list {
+    gap: 24px;
+  }
+
+  .prev,
+  .pages,
+  .next {
+    gap: 8px;
+  }
+
+  .control,
+  .page,
+  .dots {
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+    line-height: 1.22222;
+  }
+}
