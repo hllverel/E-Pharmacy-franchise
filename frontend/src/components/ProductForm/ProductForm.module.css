@@ -1,0 +1,125 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.uploadBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.imageBox {
+  border: 1.15px solid rgba(89, 177, 122, 0.6);
+  border-radius: 20px;
+  padding: 14px 18px;
+  width: 130px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f7f7;
+}
+
+.image {
+  object-fit: contain;
+}
+
+.upload {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.fileInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.uploadIcon {
+  width: 18px;
+  height: 18px;
+}
+
+.uploadText {
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.fileInput:focus-visible ~ .uploadText {
+  outline: 1px solid var(--green);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.fields {
+  display: grid;
+  gap: 12px;
+}
+
+.description textarea {
+  border-radius: 15px;
+  height: 100px;
+  width: 100%;
+  resize: none;
+  overflow-y: auto;
+}
+
+.actions {
+  margin: 0 auto;
+  display: flex;
+  gap: 8px;
+}
+
+.submit {
+  border-radius: 60px;
+  padding: 13px 28px;
+  height: 44px;
+  text-align: center;
+  color: var(--grey);
+  background: var(--green);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.28571;
+}
+
+.cancel {
+  border-radius: 60px;
+  padding: 13px 46px;
+  height: 44px;
+  text-align: center;
+  color: rgba(29, 30, 33, 0.4);
+  background: rgba(29, 30, 33, 0.1);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.28571;
+}
+
+@media (min-width: 768px) {
+  .form {
+    gap: 25px;
+  }
+
+  .imageBox {
+    width: 160px;
+    height: 160px;
+  }
+
+  .fields {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 8px;
+  }
+
+  .description {
+    grid-column: span 2 / span 2;
+  }
+}

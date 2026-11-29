@@ -69,21 +69,23 @@ export default function ProductForm({
 
   return (
     <form className={styles.form} onSubmit={handleSubmit(submit)} noValidate>
-      <div className={styles.imageBox}>
-        <img src={previewSrc} alt="" className={styles.image} />
+      <div className={styles.uploadBox}>
+        <div className={styles.imageBox}>
+          <img src={previewSrc} alt="" className={styles.image} />
+        </div>
+
+        <label className={styles.upload}>
+          <input
+            type="file"
+            accept="image/jpeg,image/png,image/webp"
+            className={styles.fileInput}
+            onChange={handleImageChange}
+          />
+          <Icon name="paperclip" className={styles.uploadIcon} />
+          <span className={styles.uploadText}>{imageLabel}</span>
+        </label>
       </div>
-
-      <label className={styles.upload}>
-        <input
-          type="file"
-          accept="image/jpeg,image/png,image/webp"
-          className={styles.fileInput}
-          onChange={handleImageChange}
-        />
-        <Icon name="paperclip" className={styles.uploadIcon} />
-        <span className={styles.uploadText}>{imageLabel}</span>
-      </label>
-
+      
       <div className={styles.fields}>
         <FormInput
           label="Medicine Name"

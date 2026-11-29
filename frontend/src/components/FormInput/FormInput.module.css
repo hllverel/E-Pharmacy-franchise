@@ -1,3 +1,8 @@
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
 .label {
   font-weight: 600;
   font-size: 14px;
@@ -7,7 +12,7 @@
 .input {
   height: 44px;
   width: 100%;
-  border: 1px solid rgba(29, 30, 33, 0.1);
+  border: 1px solid rgba(29, 30, 33, 0.2);
   border-radius: 60px;
   background: var(--white);
   padding: 13px 18px;

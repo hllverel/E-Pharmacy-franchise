@@ -1,0 +1,77 @@
+.dialog {
+  box-sizing: border-box;
+  width: calc(100% - 40px);
+  max-width: 568px;
+  max-height: calc(100% - 40px);
+  margin: auto;
+  overflow-y: auto;
+  border: none;
+  border-radius: 20px;
+  background-color: var(--white);
+  animation: modal-in 0.2s ease-out;
+}
+
+.dialog::backdrop {
+  background-color: rgba(29, 30, 33, 0.4);
+  animation: fade-in 0.2s ease-out;
+}
+
+.wide {
+  max-width: 613px;
+}
+
+.content {
+  position: relative;
+  padding: 40px 20px;
+}
+
+.title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  stroke: var(--text);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.closeIcon {
+  width: 20px;
+  height: 20px;
+}
+
+@media (min-width: 768px) {
+  .content {
+    padding: 50px;
+  }
+
+  .closeIcon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

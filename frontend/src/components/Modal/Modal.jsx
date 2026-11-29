@@ -47,7 +47,9 @@ export default function Modal({ title, onClose, initialFocusRef, wide = false, c
         <h2 id={titleId} className={styles.title}>
           {title}
         </h2>
+        
         {children}
+
         <button
           type="button"
           className={styles.close}
