@@ -1,0 +1,98 @@
+.text {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.imageBox {
+  border: 1.15px solid rgba(89, 177, 122, 0.6);
+  border-radius: 20px;
+  padding: 14px 18px;
+  width: 130px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f7f7;
+  overflow: hidden;
+  margin: 0 auto;
+  margin-bottom: 14px;
+}
+
+.image {
+  object-fit: contain;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.name {
+  text-align: center;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.supplier {
+  text-align: center;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--placeholder);
+  margin-bottom: 40px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.confirm {
+  border-radius: 60px;
+  padding: 13px 47px;
+  height: 44px;
+  text-align: center;
+  color: var(--grey);
+  background: var(--green);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.28571;
+}
+
+.cancel {
+  border-radius: 60px;
+  padding: 13px 46px;
+  height: 44px;
+  text-align: center;
+  color: rgba(29, 30, 33, 0.4);
+  background: rgba(29, 30, 33, 0.1);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.28571;
+}
+
+@media (min-width: 768px) {
+  .form {
+    gap: 25px;
+  }
+
+  .imageBox {
+    width: 160px;
+    height: 160px;
+  }
+
+  .fields {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 8px;
+  }
+
+  .description {
+    grid-column: span 2 / span 2;
+  }
+
+  .actions {
+    margin: 0;
+  }
+}

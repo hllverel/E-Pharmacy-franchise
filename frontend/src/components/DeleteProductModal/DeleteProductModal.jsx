@@ -30,8 +30,11 @@ export default function DeleteProductModal({ shopId, product, onClose, onSuccess
       <div className={styles.imageBox}>
         <img src={product.photo || placeholder} alt="" className={styles.image} />
       </div>
+
       <p className={styles.name}>{product.name}</p>
+
       {product.suppliers && <p className={styles.supplier}>{product.suppliers}</p>}
+
       <div className={styles.actions}>
         <button
           type="button"
@@ -41,6 +44,7 @@ export default function DeleteProductModal({ shopId, product, onClose, onSuccess
         >
           Confirm
         </button>
+        
         <button type="button" ref={cancelRef} className={styles.cancel} onClick={onClose}>
           Cancel
         </button>
