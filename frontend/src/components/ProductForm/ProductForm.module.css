@@ -21,10 +21,14 @@
   align-items: center;
   justify-content: center;
   background: #f7f7f7;
+  overflow: hidden;
 }
 
 .image {
   object-fit: contain;
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .upload {
@@ -121,5 +125,9 @@
 
   .description {
     grid-column: span 2 / span 2;
+  }
+
+  .actions {
+    margin: 0;
   }
 }
