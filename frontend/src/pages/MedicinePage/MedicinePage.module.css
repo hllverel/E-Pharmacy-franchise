@@ -1,5 +1,38 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.panel {
+  padding: 20px;
+  border-radius: 27px;
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    gap: 16px;
+  }
+
+  .panel {
+    padding: 32px;
+    gap: 32px;
+  }
+}
+
 @media (min-width: 1440px) {
   .page {
     padding: 0 28px;
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .panel {
+    padding: 40px;
+    gap: 40px;
   }
 }
