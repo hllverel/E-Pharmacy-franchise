@@ -21,14 +21,16 @@ export default function ProductOverview({
         />
       </div>
 
-      <div className={styles.info}>
+      <div className={styles.info}> 
         <div className={styles.titleRow}>
           <h1 className={styles.name}>{product.name}</h1>
-          <p className={styles.price}>{formatPrice(product.price)}</p>
+          {product.suppliers && (
+            <p className={styles.brand}>Brand: {product.suppliers}</p>
+          )}
         </div>
-        {product.suppliers && (
-          <p className={styles.brand}>Brand: {product.suppliers}</p>
-        )}
+
+        <p className={styles.price}>{formatPrice(product.price)}</p>
+
         {canAdd && (
           <button
             type="button"
