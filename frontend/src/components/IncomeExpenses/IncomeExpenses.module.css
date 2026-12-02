@@ -1,0 +1,114 @@
+.section {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(29, 30, 33, 0.1);
+  border-radius: 8px;
+  background-color: var(--white);
+}
+
+.title {
+  margin: 0;
+  padding: 14px;
+  background: #e7f1ed;
+}
+
+.body {
+  padding: 14px 14px 4px 14px;
+}
+
+.message {
+  margin: 0;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.day {
+  margin: 0 0 14px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.28571;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  min-height: 51px;
+  padding: 10px 0;
+  border-top: 1px solid rgba(29, 30, 33, 0.1);
+}
+
+.badge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+  padding: 4px 17px;
+  border-radius: 40px;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: -0.05em;
+}
+
+.name {
+  flex: 1;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.amount {
+  flex-shrink: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.badge.income {
+  background: rgba(89, 177, 122, 0.1);
+  color: var(--green);
+}
+
+.badge.expense {
+  background: rgba(232, 80, 80, 0.1);
+  color: #e85050;
+}
+
+.badge.error {
+  background: rgba(29, 30, 33, 0.1);
+  color: var(--text);
+}
+
+.amount.income {
+  color: var(--green);
+}
+
+.amount.expense {
+  color: #e85050;
+}
+
+.amount.error {
+  color: var(--text);
+}
+
+@media (min-width: 768px) {
+  .title {
+    padding: 20px;
+  }
+
+  .body {
+    padding: 20px 20px 4px 20px;
+  }
+
+  .item {
+    gap: 40px;
+  }
+
+  .badge {
+    font-size: 14px;
+  }
+
+  .name,
+  .amount {
+    font-size: 16px;
+  }
+}

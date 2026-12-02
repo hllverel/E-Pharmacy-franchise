@@ -47,11 +47,13 @@ export default function StatisticsPage() {
       {state.status === 'ready' && (
         <>
           <StatsOverview totals={state.data.totals} />
+
           <div className={styles.columns}>
             <RecentCustomers
               customers={state.data.recentCustomers}
               onView={(customer) => setSelectedClientId(customer._id)}
             />
+            
             <IncomeExpenses transactions={state.data.transactions} />
           </div>
         </>

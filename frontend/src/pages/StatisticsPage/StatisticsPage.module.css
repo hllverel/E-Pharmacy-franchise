@@ -1,0 +1,21 @@
+.columns {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media (min-width: 768px) {
+  .columns {
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .page {
+    padding: 0 28px;
+  }
+
+  .columns {
+    flex-direction: row;
+  }
+}
