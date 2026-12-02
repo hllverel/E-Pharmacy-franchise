@@ -114,6 +114,7 @@
 @media (min-width: 1440px) {
   .overview {
     width: 364px;
+    min-width: 364px;
     flex-direction: column;
     gap: 20px;
   }
