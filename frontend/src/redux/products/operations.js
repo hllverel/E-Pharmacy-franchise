@@ -1,9 +1,9 @@
-import { createAsyncThunk } from '@reduxjs/toolkit';
-import { api } from '../../api/axiosInstance';
-import { getErrorMessage } from '../../utils/getErrorMessage';
+import { createAsyncThunk } from "@reduxjs/toolkit";
+import { api } from "../../api/axiosInstance";
+import { getErrorMessage } from "../../utils/getErrorMessage";
 
 export const fetchProducts = createAsyncThunk(
-  'products/fetch',
+  "products/fetch",
   async ({ shopId, params }, thunkAPI) => {
     try {
       const { data } = await api.get(`/shop/${shopId}/product`, { params });
@@ -15,7 +15,7 @@ export const fetchProducts = createAsyncThunk(
 );
 
 export const createProduct = createAsyncThunk(
-  'products/create',
+  "products/create",
   async ({ shopId, formData }, thunkAPI) => {
     try {
       const { data } = await api.post(`/shop/${shopId}/product/add`, formData);
@@ -27,7 +27,7 @@ export const createProduct = createAsyncThunk(
 );
 
 export const updateProduct = createAsyncThunk(
-  'products/update',
+  "products/update",
   async ({ shopId, productId, formData }, thunkAPI) => {
     try {
       const { data } = await api.put(
@@ -42,7 +42,7 @@ export const updateProduct = createAsyncThunk(
 );
 
 export const deleteProduct = createAsyncThunk(
-  'products/delete',
+  "products/delete",
   async ({ shopId, productId }, thunkAPI) => {
     try {
       await api.delete(`/shop/${shopId}/product/${productId}/delete`);
@@ -54,7 +54,7 @@ export const deleteProduct = createAsyncThunk(
 );
 
 export const addToShop = createAsyncThunk(
-  'products/addToShop',
+  "products/addToShop",
   async ({ shopId, productId }, thunkAPI) => {
     try {
       const { data } = await api.post(

@@ -1,6 +1,6 @@
-import { useState } from 'react';
-import Icon from '../Icon/Icon';
-import styles from './FilterPanel.module.css';
+import { useState } from "react";
+import Icon from "../Icon/Icon";
+import styles from "./FilterPanel.module.css";
 
 export default function FilterPanel({
   categories,

@@ -1,6 +1,6 @@
-import { useId } from 'react';
-import { formatMoney } from '../../utils/formatNumber';
-import styles from './RecentCustomers.module.css';
+import { useId } from "react";
+import { formatMoney } from "../../utils/formatNumber";
+import styles from "./RecentCustomers.module.css";
 
 export default function RecentCustomers({ customers, onView }) {
   const headingId = useId();

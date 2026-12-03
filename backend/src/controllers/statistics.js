@@ -1,5 +1,5 @@
-import { getShopByOwner } from '../services/shop.js';
-import { getStatistics, getClientGoods } from '../services/statistics.js';
+import { getShopByOwner } from "../services/shop.js";
+import { getStatistics, getClientGoods } from "../services/statistics.js";
 
 export const getStatisticsController = async (req, res) => {
   const shop = await getShopByOwner(req.user._id);
@@ -7,7 +7,7 @@ export const getStatisticsController = async (req, res) => {
 
   res.status(200).json({
     status: 200,
-    message: 'Statistics retrieved successfully',
+    message: "Statistics retrieved successfully",
     data,
   });
 };
@@ -17,7 +17,7 @@ export const getClientGoodsController = async (req, res) => {
 
   res.status(200).json({
     status: 200,
-    message: 'Client goods retrieved successfully',
+    message: "Client goods retrieved successfully",
     data,
   });
 };

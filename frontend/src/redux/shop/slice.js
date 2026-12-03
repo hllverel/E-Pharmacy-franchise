@@ -1,6 +1,6 @@
-import { createSlice, isAnyOf } from '@reduxjs/toolkit';
-import { createShop, getShop, updateShop } from './operations';
-import { logout } from '../auth/operations';
+import { createSlice, isAnyOf } from "@reduxjs/toolkit";
+import { createShop, getShop, updateShop } from "./operations";
+import { logout } from "../auth/operations";
 
 const initialState = {
   shop: null,
@@ -8,7 +8,7 @@ const initialState = {
 };
 
 const shopSlice = createSlice({
-  name: 'shop',
+  name: "shop",
   initialState,
   extraReducers: (builder) => {
     builder

@@ -1,6 +1,6 @@
-import Icon from '../Icon/Icon';
-import styles from './Pagination.module.css';
-import { useMediaQuery } from '../../hooks/useMediaQuery';
+import Icon from "../Icon/Icon";
+import styles from "./Pagination.module.css";
+import { useMediaQuery } from "../../hooks/useMediaQuery";
 
 const getPages = (page, totalPages, size) => {
   const offset = Math.floor((size - 1) / 2);
@@ -10,8 +10,8 @@ const getPages = (page, totalPages, size) => {
 };
 
 export default function Pagination({ page, totalPages, onChange }) {
-  const isTablet = useMediaQuery('(min-width: 768px)');
-  const isRegularPhone = useMediaQuery('(min-width: 375px)');
+  const isTablet = useMediaQuery("(min-width: 768px)");
+  const isRegularPhone = useMediaQuery("(min-width: 375px)");
 
   if (totalPages <= 1) {
     return null;
@@ -34,7 +34,10 @@ export default function Pagination({ page, totalPages, onChange }) {
               disabled={isFirst}
               aria-label="First page"
             >
-              <Icon name="chevrons" className={`${styles.icon} ${styles.flip}`} />
+              <Icon
+                name="chevrons"
+                className={`${styles.icon} ${styles.flip}`}
+              />
             </button>
           </li>
           <li>
@@ -45,39 +48,42 @@ export default function Pagination({ page, totalPages, onChange }) {
               disabled={isFirst}
               aria-label="Previous page"
             >
-              <Icon name="chevron" className={`${styles.icon} ${styles.flip}`} />
+              <Icon
+                name="chevron"
+                className={`${styles.icon} ${styles.flip}`}
+              />
             </button>
           </li>
         </div>
 
         <div className={styles.pages}>
-        {pages[0] > 1 && (
-          <li className={styles.dots} aria-hidden="true">
-            ...
-          </li>
-        )}
+          {pages[0] > 1 && (
+            <li className={styles.dots} aria-hidden="true">
+              ...
+            </li>
+          )}
 
-        {pages.map((number) => (
-          <li key={number}>
-            <button
-              type="button"
-              className={`${styles.page} ${number === page ? styles.active : ''}`}
-              onClick={() => onChange(number)}
-              aria-label={`Page ${number}`}
-              aria-current={number === page ? 'page' : undefined}
-            >
-              {number}
-            </button>
-          </li>
-        ))}
+          {pages.map((number) => (
+            <li key={number}>
+              <button
+                type="button"
+                className={`${styles.page} ${number === page ? styles.active : ""}`}
+                onClick={() => onChange(number)}
+                aria-label={`Page ${number}`}
+                aria-current={number === page ? "page" : undefined}
+              >
+                {number}
+              </button>
+            </li>
+          ))}
 
-        {pages[pages.length - 1] < totalPages && (
-          <li className={styles.dots} aria-hidden="true">
-            ...
-          </li>
-        )}
+          {pages[pages.length - 1] < totalPages && (
+            <li className={styles.dots} aria-hidden="true">
+              ...
+            </li>
+          )}
         </div>
-        
+
         <div className={styles.next}>
           <li>
             <button

@@ -1,11 +1,11 @@
-import { createShop, getShop, updateShop } from '../services/shop.js';
+import { createShop, getShop, updateShop } from "../services/shop.js";
 
 export const createShopController = async (req, res) => {
   const shop = await createShop(req.user, req.body, req.file);
 
   res.status(201).json({
     status: 201,
-    message: 'Shop created successfully',
+    message: "Shop created successfully",
     data: shop,
   });
 };
@@ -15,7 +15,7 @@ export const getShopController = async (req, res) => {
 
   res.status(200).json({
     status: 200,
-    message: 'Shop retrieved successfully',
+    message: "Shop retrieved successfully",
     data: shop,
   });
 };
@@ -25,7 +25,7 @@ export const updateShopController = async (req, res) => {
 
   res.status(200).json({
     status: 200,
-    message: 'Shop updated successfully',
+    message: "Shop updated successfully",
     data: shop,
   });
 };

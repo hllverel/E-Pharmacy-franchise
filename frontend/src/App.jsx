@@ -1,15 +1,15 @@
-import { Navigate, Route, Routes } from 'react-router-dom';
-import SharedLayout from './components/SharedLayout/SharedLayout';
-import PrivateRoute from './routes/PrivateRoute';
-import RestrictedRoute from './routes/RestrictedRoute';
-import HomeRedirect from './routes/HomeRedirect';
-import RegisterPage from './pages/RegisterPage/RegisterPage';
-import LoginPage from './pages/LoginPage/LoginPage';
-import CreateShopPage from './pages/CreateShopPage/CreateShopPage';
-import EditShopPage from './pages/EditShopPage/EditShopPage';
-import ShopPage from './pages/ShopPage/ShopPage';
-import MedicinePage from './pages/MedicinePage/MedicinePage';
-import StatisticsPage from './pages/StatisticsPage/StatisticsPage';
+import { Navigate, Route, Routes } from "react-router-dom";
+import SharedLayout from "./components/SharedLayout/SharedLayout";
+import PrivateRoute from "./routes/PrivateRoute";
+import RestrictedRoute from "./routes/RestrictedRoute";
+import HomeRedirect from "./routes/HomeRedirect";
+import RegisterPage from "./pages/RegisterPage/RegisterPage";
+import LoginPage from "./pages/LoginPage/LoginPage";
+import CreateShopPage from "./pages/CreateShopPage/CreateShopPage";
+import EditShopPage from "./pages/EditShopPage/EditShopPage";
+import ShopPage from "./pages/ShopPage/ShopPage";
+import MedicinePage from "./pages/MedicinePage/MedicinePage";
+import StatisticsPage from "./pages/StatisticsPage/StatisticsPage";
 
 export default function App() {
   return (

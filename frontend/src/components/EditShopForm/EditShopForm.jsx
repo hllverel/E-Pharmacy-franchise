@@ -1,14 +1,14 @@
-import { useForm } from 'react-hook-form';
-import { yupResolver } from '@hookform/resolvers/yup';
-import { useDispatch, useSelector } from 'react-redux';
-import { useNavigate } from 'react-router-dom';
-import toast from 'react-hot-toast';
-import ShopFields from '../ShopFields/ShopFields';
-import DeliveryRadios from '../DeliveryRadios/DeliveryRadios';
-import { updateShop } from '../../redux/shop/operations';
-import { selectIsShopLoading } from '../../redux/shop/selectors';
-import { editShopSchema } from '../../validation/shopSchemas';
-import styles from './EditShopForm.module.css';
+import { useForm } from "react-hook-form";
+import { yupResolver } from "@hookform/resolvers/yup";
+import { useDispatch, useSelector } from "react-redux";
+import { useNavigate } from "react-router-dom";
+import toast from "react-hot-toast";
+import ShopFields from "../ShopFields/ShopFields";
+import DeliveryRadios from "../DeliveryRadios/DeliveryRadios";
+import { updateShop } from "../../redux/shop/operations";
+import { selectIsShopLoading } from "../../redux/shop/selectors";
+import { editShopSchema } from "../../validation/shopSchemas";
+import styles from "./EditShopForm.module.css";
 
 export default function EditShopForm({ shop }) {
   const dispatch = useDispatch();
@@ -36,13 +36,15 @@ export default function EditShopForm({ shop }) {
   const onSubmit = async (values) => {
     const payload = {
       ...values,
-      hasOwnDelivery: values.hasOwnDelivery === 'true',
+      hasOwnDelivery: values.hasOwnDelivery === "true",
     };
 
     try {
-      await dispatch(updateShop({ shopId: shop._id, values: payload })).unwrap();
-      toast.success('Shop updated successfully');
-      navigate('/shop');
+      await dispatch(
+        updateShop({ shopId: shop._id, values: payload }),
+      ).unwrap();
+      toast.success("Shop updated successfully");
+      navigate("/shop");
     } catch (message) {
       toast.error(message);
     }

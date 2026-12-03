@@ -1,13 +1,21 @@
-import { Link } from 'react-router-dom';
-import Logo from '../Logo/Logo';
-import Icon from '../Icon/Icon';
-import { useNavLinks } from '../../hooks/useNavLinks';
-import styles from './Footer.module.css';
+import { Link } from "react-router-dom";
+import Logo from "../Logo/Logo";
+import Icon from "../Icon/Icon";
+import { useNavLinks } from "../../hooks/useNavLinks";
+import styles from "./Footer.module.css";
 
 const socialLinks = [
-  { name: 'Facebook', href: 'https://www.facebook.com/goITclub/', icon: 'facebook' },
-  { name: 'Instagram', href: 'https://www.instagram.com/goitclub/', icon: 'instagram' },
-  { name: 'YouTube', href: 'https://www.youtube.com/c/GoIT', icon: 'youtube' },
+  {
+    name: "Facebook",
+    href: "https://www.facebook.com/goITclub/",
+    icon: "facebook",
+  },
+  {
+    name: "Instagram",
+    href: "https://www.instagram.com/goitclub/",
+    icon: "instagram",
+  },
+  { name: "YouTube", href: "https://www.youtube.com/c/GoIT", icon: "youtube" },
 ];
 
 export default function Footer() {
@@ -19,8 +27,8 @@ export default function Footer() {
         <Logo light />
       </div>
       <p className={styles.text}>
-        Created a drug franchise that embodies effective formulas and changes the
-        approach to treatment.
+        Created a drug franchise that embodies effective formulas and changes
+        the approach to treatment.
       </p>
 
       <nav aria-label="Footer navigation" className={styles.nav}>
@@ -54,11 +62,17 @@ export default function Footer() {
       <div className={styles.seperator}></div>
 
       <div className={styles.bottom}>
-        <p className={styles.copyright}>© E-Pharmacy 2023. All Rights Reserved</p>
+        <p className={styles.copyright}>
+          © E-Pharmacy 2023. All Rights Reserved
+        </p>
         <span>|</span>
-        <a href="#" className={styles.legalLink}>Privacy Policy</a>
+        <a href="#" className={styles.legalLink}>
+          Privacy Policy
+        </a>
         <span>|</span>
-        <a href="#" className={styles.legalLink}>Terms & Conditions</a>
+        <a href="#" className={styles.legalLink}>
+          Terms & Conditions
+        </a>
       </div>
     </footer>
   );

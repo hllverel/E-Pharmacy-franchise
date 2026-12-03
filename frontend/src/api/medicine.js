@@ -1,4 +1,4 @@
-import { api } from './axiosInstance';
+import { api } from "./axiosInstance";
 
 export const getProductRequest = async (shopId, productId) => {
   const { data } = await api.get(`/shop/${shopId}/product/${productId}`);

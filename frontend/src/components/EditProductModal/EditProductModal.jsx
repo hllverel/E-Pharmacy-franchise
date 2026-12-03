@@ -1,11 +1,16 @@
-import { useState } from 'react';
-import { useDispatch } from 'react-redux';
-import toast from 'react-hot-toast';
-import Modal from '../Modal/Modal';
-import ProductForm from '../ProductForm/ProductForm';
-import { updateProduct } from '../../redux/products/operations';
+import { useState } from "react";
+import { useDispatch } from "react-redux";
+import toast from "react-hot-toast";
+import Modal from "../Modal/Modal";
+import ProductForm from "../ProductForm/ProductForm";
+import { updateProduct } from "../../redux/products/operations";
 
-export default function EditProductModal({ shopId, product, onClose, onSuccess }) {
+export default function EditProductModal({
+  shopId,
+  product,
+  onClose,
+  onSuccess,
+}) {
   const dispatch = useDispatch();
   const [isLoading, setIsLoading] = useState(false);
 
@@ -15,7 +20,7 @@ export default function EditProductModal({ shopId, product, onClose, onSuccess }
       await dispatch(
         updateProduct({ shopId, productId: product._id, formData }),
       ).unwrap();
-      toast.success('Medicine updated successfully');
+      toast.success("Medicine updated successfully");
       onClose();
       onSuccess();
     } catch (message) {

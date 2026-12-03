@@ -3,14 +3,14 @@ const HOUR = 60 * MINUTE;
 const DAY = 24 * HOUR;
 
 const UNITS = [
-  ['year', 365 * DAY],
-  ['month', 30 * DAY],
-  ['day', DAY],
-  ['hour', HOUR],
-  ['minute', MINUTE],
+  ["year", 365 * DAY],
+  ["month", 30 * DAY],
+  ["day", DAY],
+  ["hour", HOUR],
+  ["minute", MINUTE],
 ];
 
-const formatter = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
+const formatter = new Intl.RelativeTimeFormat("en", { numeric: "auto" });
 
 export const formatRelativeTime = (date) => {
   const difference = new Date(date).getTime() - Date.now();
@@ -21,5 +21,5 @@ export const formatRelativeTime = (date) => {
     }
   }
 
-  return 'just now';
+  return "just now";
 };

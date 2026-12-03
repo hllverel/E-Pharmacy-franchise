@@ -1,6 +1,6 @@
-import { Link } from 'react-router-dom';
-import Icon from '../Icon/Icon';
-import styles from './ShopHeader.module.css';
+import { Link } from "react-router-dom";
+import Icon from "../Icon/Icon";
+import styles from "./ShopHeader.module.css";
 
 export default function ShopHeader({ shop, onAddMedicine }) {
   return (
@@ -24,12 +24,16 @@ export default function ShopHeader({ shop, onAddMedicine }) {
             </p>
           </div>
         </div>
-        
+
         <div className={styles.actions}>
           <Link to="/edit-shop" className={styles.edit}>
             Edit data
           </Link>
-          <button type="button" className={styles.add} onClick={() => onAddMedicine?.()}>
+          <button
+            type="button"
+            className={styles.add}
+            onClick={() => onAddMedicine?.()}
+          >
             Add medicine
           </button>
         </div>

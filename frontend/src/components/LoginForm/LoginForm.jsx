@@ -1,13 +1,13 @@
-import { useForm } from 'react-hook-form';
-import { yupResolver } from '@hookform/resolvers/yup';
-import { useDispatch, useSelector } from 'react-redux';
-import { Link } from 'react-router-dom';
-import toast from 'react-hot-toast';
-import FormInput from '../FormInput/FormInput';
-import { login } from '../../redux/auth/operations';
-import { selectIsLoading } from '../../redux/auth/selectors';
-import { loginSchema } from '../../validation/authSchemas';
-import styles from './LoginForm.module.css';
+import { useForm } from "react-hook-form";
+import { yupResolver } from "@hookform/resolvers/yup";
+import { useDispatch, useSelector } from "react-redux";
+import { Link } from "react-router-dom";
+import toast from "react-hot-toast";
+import FormInput from "../FormInput/FormInput";
+import { login } from "../../redux/auth/operations";
+import { selectIsLoading } from "../../redux/auth/selectors";
+import { loginSchema } from "../../validation/authSchemas";
+import styles from "./LoginForm.module.css";
 
 export default function LoginForm() {
   const dispatch = useDispatch();
@@ -19,7 +19,7 @@ export default function LoginForm() {
     formState: { errors },
   } = useForm({
     resolver: yupResolver(loginSchema),
-    defaultValues: { email: '', password: '' },
+    defaultValues: { email: "", password: "" },
   });
 
   const onSubmit = async (values) => {
@@ -38,14 +38,14 @@ export default function LoginForm() {
           placeholder="Email address"
           autoComplete="email"
           error={errors.email}
-          registration={register('email')}
+          registration={register("email")}
         />
         <FormInput
           type="password"
           placeholder="Password"
           autoComplete="current-password"
           error={errors.password}
-          registration={register('password')}
+          registration={register("password")}
         />
       </div>
 

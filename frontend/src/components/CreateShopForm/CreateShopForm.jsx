@@ -1,17 +1,17 @@
-import { useState } from 'react';
-import { useForm } from 'react-hook-form';
-import { yupResolver } from '@hookform/resolvers/yup';
-import { useDispatch, useSelector } from 'react-redux';
-import toast from 'react-hot-toast';
-import FormInput from '../FormInput/FormInput';
-import ShopFields from '../ShopFields/ShopFields';
-import DeliveryRadios from '../DeliveryRadios/DeliveryRadios';
-import Icon from '../Icon/Icon';
-import { createShop } from '../../redux/shop/operations';
-import { selectIsShopLoading } from '../../redux/shop/selectors';
-import { createShopSchema } from '../../validation/shopSchemas';
-import { ALLOWED_IMAGE_TYPES, MAX_IMAGE_SIZE } from '../../constants/upload';
-import styles from './CreateShopForm.module.css';
+import { useState } from "react";
+import { useForm } from "react-hook-form";
+import { yupResolver } from "@hookform/resolvers/yup";
+import { useDispatch, useSelector } from "react-redux";
+import toast from "react-hot-toast";
+import FormInput from "../FormInput/FormInput";
+import ShopFields from "../ShopFields/ShopFields";
+import DeliveryRadios from "../DeliveryRadios/DeliveryRadios";
+import Icon from "../Icon/Icon";
+import { createShop } from "../../redux/shop/operations";
+import { selectIsShopLoading } from "../../redux/shop/selectors";
+import { createShopSchema } from "../../validation/shopSchemas";
+import { ALLOWED_IMAGE_TYPES, MAX_IMAGE_SIZE } from "../../constants/upload";
+import styles from "./CreateShopForm.module.css";
 
 export default function CreateShopForm() {
   const dispatch = useDispatch();
@@ -25,15 +25,15 @@ export default function CreateShopForm() {
   } = useForm({
     resolver: yupResolver(createShopSchema),
     defaultValues: {
-      name: '',
-      ownerName: '',
-      email: '',
-      phone: '',
-      street: '',
-      city: '',
-      zip: '',
-      hasOwnDelivery: 'true',
-      password: '',
+      name: "",
+      ownerName: "",
+      email: "",
+      phone: "",
+      street: "",
+      city: "",
+      zip: "",
+      hasOwnDelivery: "true",
+      password: "",
     },
   });
 
@@ -46,15 +46,15 @@ export default function CreateShopForm() {
     }
 
     if (!ALLOWED_IMAGE_TYPES.includes(file.type)) {
-      toast.error('Only JPEG, PNG or WebP images are allowed');
-      event.target.value = '';
+      toast.error("Only JPEG, PNG or WebP images are allowed");
+      event.target.value = "";
       setLogo(null);
       return;
     }
 
     if (file.size > MAX_IMAGE_SIZE) {
-      toast.error('The image must be 2 MB or smaller');
-      event.target.value = '';
+      toast.error("The image must be 2 MB or smaller");
+      event.target.value = "";
       setLogo(null);
       return;
     }
@@ -68,12 +68,12 @@ export default function CreateShopForm() {
       formData.append(key, value);
     });
     if (logo) {
-      formData.append('logo', logo);
+      formData.append("logo", logo);
     }
 
     try {
       await dispatch(createShop(formData)).unwrap();
-      toast.success('Shop created successfully');
+      toast.success("Shop created successfully");
     } catch (message) {
       toast.error(message);
     }
@@ -89,7 +89,7 @@ export default function CreateShopForm() {
           placeholder="Enter text"
           autoComplete="current-password"
           error={errors.password}
-          registration={register('password')}
+          registration={register("password")}
         />
       </div>
 

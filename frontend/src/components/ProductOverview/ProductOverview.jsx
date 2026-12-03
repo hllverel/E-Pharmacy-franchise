@@ -1,6 +1,6 @@
-import placeholder from '../../assets/images/product-placeholder.webp';
-import { formatPrice } from '../../utils/formatPrice';
-import styles from './ProductOverview.module.css';
+import placeholder from "../../assets/images/product-placeholder.webp";
+import { formatPrice } from "../../utils/formatPrice";
+import styles from "./ProductOverview.module.css";
 
 export default function ProductOverview({
   product,
@@ -21,7 +21,7 @@ export default function ProductOverview({
         />
       </div>
 
-      <div className={styles.info}> 
+      <div className={styles.info}>
         <div className={styles.titleRow}>
           <h1 className={styles.name}>{product.name}</h1>
           {product.suppliers && (
@@ -38,7 +38,7 @@ export default function ProductOverview({
             onClick={onAddToShop}
             disabled={isAdding || isAdded}
           >
-            {isAdded ? 'Added to shop' : 'Add to shop'}
+            {isAdded ? "Added to shop" : "Add to shop"}
           </button>
         )}
       </div>

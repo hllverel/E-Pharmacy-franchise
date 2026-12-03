@@ -1,6 +1,6 @@
-import { createSlice } from '@reduxjs/toolkit';
-import { register, login, logout, refreshUser } from './operations';
-import { createShop } from '../shop/operations';
+import { createSlice } from "@reduxjs/toolkit";
+import { register, login, logout, refreshUser } from "./operations";
+import { createShop } from "../shop/operations";
 
 const initialState = {
   user: { name: null, email: null },
@@ -12,7 +12,7 @@ const initialState = {
 };
 
 const authSlice = createSlice({
-  name: 'auth',
+  name: "auth",
   initialState,
   extraReducers: (builder) => {
     builder

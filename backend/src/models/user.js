@@ -1,4 +1,4 @@
-import { model, Schema } from 'mongoose';
+import { model, Schema } from "mongoose";
 
 const userSchema = new Schema(
   {
@@ -11,4 +11,4 @@ const userSchema = new Schema(
   { timestamps: true, versionKey: false },
 );
 
-export const User = model('users', userSchema);
+export const User = model("users", userSchema);

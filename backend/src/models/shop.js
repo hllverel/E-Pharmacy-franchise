@@ -1,8 +1,13 @@
-import { model, Schema } from 'mongoose';
+import { model, Schema } from "mongoose";
 
 const shopSchema = new Schema(
   {
-    owner: { type: Schema.Types.ObjectId, ref: 'users', required: true, unique: true },
+    owner: {
+      type: Schema.Types.ObjectId,
+      ref: "users",
+      required: true,
+      unique: true,
+    },
     name: { type: String, required: true },
     ownerName: { type: String, required: true },
     email: { type: String, required: true },
@@ -16,4 +21,4 @@ const shopSchema = new Schema(
   { timestamps: true, versionKey: false },
 );
 
-export const Shop = model('shops', shopSchema);
+export const Shop = model("shops", shopSchema);

@@ -1,5 +1,5 @@
-import { formatRelativeTime } from '../../utils/formatRelativeTime';
-import styles from './ReviewCard.module.css';
+import { formatRelativeTime } from "../../utils/formatRelativeTime";
+import styles from "./ReviewCard.module.css";
 
 export default function ReviewCard({ review }) {
   return (

@@ -15,17 +15,17 @@
 }
 
 .infoLabel {
-font-weight: 500;
-font-size: 12px;
-line-height: 117%;
-color: rgba(29, 30, 33, 0.4);;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 117%;
+  color: rgba(29, 30, 33, 0.4);
 }
 
 .infoValue {
   margin: 0;
   overflow: hidden;
-font-weight: 500;
-line-height: 129%;
+  font-weight: 500;
+  line-height: 129%;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -74,26 +74,26 @@ line-height: 129%;
 }
 
 .itemName {
-font-weight: 600;
-font-size: 14px;
-line-height: 140%;
-color: var(--text);
-margin-bottom: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 140%;
+  color: var(--text);
+  margin-bottom: 4px;
 }
 
 .itemDescription {
-font-size: 12px;
-line-height: 117%;
-white-space: nowrap;
-overflow: hidden;
-text-overflow: ellipsis;
+  font-size: 12px;
+  line-height: 117%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .itemPrice {
-font-weight: 500;
-line-height: 129%;
-color: var(--text);
-font-size: 14px;
+  font-weight: 500;
+  line-height: 129%;
+  color: var(--text);
+  font-size: 14px;
 }
 
 @media (min-width: 768px) {

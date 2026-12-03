@@ -1,6 +1,6 @@
-import { createSlice } from '@reduxjs/toolkit';
-import { fetchProducts } from './operations';
-import { logout } from '../auth/operations';
+import { createSlice } from "@reduxjs/toolkit";
+import { fetchProducts } from "./operations";
+import { logout } from "../auth/operations";
 
 const initialState = {
   items: [],
@@ -13,7 +13,7 @@ const initialState = {
 };
 
 const productsSlice = createSlice({
-  name: 'products',
+  name: "products",
   initialState,
   extraReducers: (builder) => {
     builder
@@ -24,7 +24,8 @@ const productsSlice = createSlice({
       })
       .addCase(fetchProducts.fulfilled, (state, action) => {
         if (state.currentRequestId !== action.meta.requestId) return;
-        const { products, categories, page, totalPages, totalItems } = action.payload;
+        const { products, categories, page, totalPages, totalItems } =
+          action.payload;
         state.items = products;
         state.categories = categories;
         state.page = page;

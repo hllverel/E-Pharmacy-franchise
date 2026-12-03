@@ -1,13 +1,12 @@
-import { createAsyncThunk } from '@reduxjs/toolkit';
-import { api, setAuthHeader, clearAuthHeader } from '../../api/axiosInstance';
-import { getErrorMessage } from '../../utils/getErrorMessage';
-
+import { createAsyncThunk } from "@reduxjs/toolkit";
+import { api, setAuthHeader, clearAuthHeader } from "../../api/axiosInstance";
+import { getErrorMessage } from "../../utils/getErrorMessage";
 
 export const register = createAsyncThunk(
-  'auth/register',
+  "auth/register",
   async (credentials, thunkAPI) => {
     try {
-      const { data } = await api.post('/user/register', credentials);
+      const { data } = await api.post("/user/register", credentials);
       return data.data;
     } catch (error) {
       return thunkAPI.rejectWithValue(getErrorMessage(error));
@@ -16,13 +15,13 @@ export const register = createAsyncThunk(
 );
 
 export const login = createAsyncThunk(
-  'auth/login',
+  "auth/login",
   async (credentials, thunkAPI) => {
     try {
-      const { data } = await api.post('/user/login', credentials);
+      const { data } = await api.post("/user/login", credentials);
       const { token } = data.data;
       setAuthHeader(token);
-      const info = await api.get('/user/user-info');
+      const info = await api.get("/user/user-info");
       return { token, ...info.data.data };
     } catch (error) {
       clearAuthHeader();
@@ -31,24 +30,24 @@ export const login = createAsyncThunk(
   },
 );
 
-export const logout = createAsyncThunk('auth/logout', async () => {
+export const logout = createAsyncThunk("auth/logout", async () => {
   try {
-    await api.get('/user/logout');
+    await api.get("/user/logout");
   } finally {
     clearAuthHeader();
   }
 });
 
 export const refreshUser = createAsyncThunk(
-  'auth/refresh',
+  "auth/refresh",
   async (_, thunkAPI) => {
     const { token } = thunkAPI.getState().auth;
     if (!token) {
-      return thunkAPI.rejectWithValue('No token');
+      return thunkAPI.rejectWithValue("No token");
     }
     try {
       setAuthHeader(token);
-      const { data } = await api.get('/user/user-info');
+      const { data } = await api.get("/user/user-info");
       return data.data;
     } catch (error) {
       clearAuthHeader();

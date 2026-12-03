@@ -1,10 +1,10 @@
-import { useEffect, useState } from 'react';
-import toast from 'react-hot-toast';
-import ReviewCard from '../ReviewCard/ReviewCard';
-import Pagination from '../Pagination/Pagination';
-import { getReviewsRequest } from '../../api/medicine';
-import { getErrorMessage } from '../../utils/getErrorMessage';
-import styles from './ReviewsTab.module.css';
+import { useEffect, useState } from "react";
+import toast from "react-hot-toast";
+import ReviewCard from "../ReviewCard/ReviewCard";
+import Pagination from "../Pagination/Pagination";
+import { getReviewsRequest } from "../../api/medicine";
+import { getErrorMessage } from "../../utils/getErrorMessage";
+import styles from "./ReviewsTab.module.css";
 
 const REVIEWS_PER_PAGE = 3;
 
@@ -61,7 +61,11 @@ export default function ReviewsTab({ shopId, productId }) {
           <ReviewCard key={review._id} review={review} />
         ))}
       </ul>
-      <Pagination page={page} totalPages={result.totalPages} onChange={setPage} />
+      <Pagination
+        page={page}
+        totalPages={result.totalPages}
+        onChange={setPage}
+      />
     </>
   );
 }

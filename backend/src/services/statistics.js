@@ -1,8 +1,8 @@
-import createHttpError from 'http-errors';
-import { Product } from '../models/product.js';
-import { Supplier } from '../models/supplier.js';
-import { Customer } from '../models/customer.js';
-import { Transaction } from '../models/transaction.js';
+import createHttpError from "http-errors";
+import { Product } from "../models/product.js";
+import { Supplier } from "../models/supplier.js";
+import { Customer } from "../models/customer.js";
+import { Transaction } from "../models/transaction.js";
 
 export const getStatistics = async (shop) => {
   const latestTransaction = await Transaction.findOne().sort({ date: -1 });
@@ -12,7 +12,7 @@ export const getStatistics = async (shop) => {
       shop ? Product.countDocuments({ shop: shop._id }) : 0,
       Supplier.countDocuments(),
       Customer.countDocuments(),
-      Customer.find({}, 'name email spent phone address registerDate')
+      Customer.find({}, "name email spent phone address registerDate")
         .sort({ registerDate: -1, _id: -1 })
         .limit(5),
       latestTransaction
@@ -29,11 +29,11 @@ export const getStatistics = async (shop) => {
 
 export const getClientGoods = async (clientId) => {
   const customer = await Customer.findById(clientId).populate(
-    'purchases.product',
-    'name description photo',
+    "purchases.product",
+    "name description photo",
   );
   if (!customer) {
-    throw createHttpError(404, 'Client not found');
+    throw createHttpError(404, "Client not found");
   }
 
   return {

@@ -1,4 +1,4 @@
-import { configureStore } from '@reduxjs/toolkit';
+import { configureStore } from "@reduxjs/toolkit";
 import {
   persistStore,
   persistReducer,
@@ -8,16 +8,16 @@ import {
   PERSIST,
   PURGE,
   REGISTER,
-} from 'redux-persist';
-import storage from 'redux-persist/es/storage';
-import { authReducer } from './auth/slice';
-import { shopReducer } from './shop/slice';
-import { productsReducer } from './products/slice';
+} from "redux-persist";
+import storage from "redux-persist/es/storage";
+import { authReducer } from "./auth/slice";
+import { shopReducer } from "./shop/slice";
+import { productsReducer } from "./products/slice";
 
 const authPersistConfig = {
-  key: 'auth',
+  key: "auth",
   storage,
-  whitelist: ['token'],
+  whitelist: ["token"],
 };
 
 export const store = configureStore({

@@ -1,6 +1,6 @@
-import photo from '../../assets/images/shop-photo.webp';
-import photo2x from '../../assets/images/shop-photo@2x.webp';
-import styles from './ShopFormLayout.module.css';
+import photo from "../../assets/images/shop-photo.webp";
+import photo2x from "../../assets/images/shop-photo@2x.webp";
+import styles from "./ShopFormLayout.module.css";
 
 export default function ShopFormLayout({ title, children }) {
   return (
@@ -13,7 +13,7 @@ export default function ShopFormLayout({ title, children }) {
         </p>
         {children}
       </div>
-      
+
       <img
         src={photo}
         srcSet={`${photo} 1x, ${photo2x} 2x`}

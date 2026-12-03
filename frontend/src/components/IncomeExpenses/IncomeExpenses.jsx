@@ -1,7 +1,7 @@
-import { useId } from 'react';
-import { formatDayLabel } from '../../utils/formatDayLabel';
-import { formatSignedAmount } from '../../utils/formatNumber';
-import styles from './IncomeExpenses.module.css';
+import { useId } from "react";
+import { formatDayLabel } from "../../utils/formatDayLabel";
+import { formatSignedAmount } from "../../utils/formatNumber";
+import styles from "./IncomeExpenses.module.css";
 
 export default function IncomeExpenses({ transactions }) {
   const headingId = useId();
@@ -25,10 +25,12 @@ export default function IncomeExpenses({ transactions }) {
 
                 return (
                   <li key={_id} className={styles.item}>
-                    <span className={`${styles.badge} ${typeClass}`}>{type}</span>
+                    <span className={`${styles.badge} ${typeClass}`}>
+                      {type}
+                    </span>
                     <p className={styles.name}>{name}</p>
                     <p className={`${styles.amount} ${typeClass}`}>
-                      {type === 'Error' ? <s>{formatted}</s> : formatted}
+                      {type === "Error" ? <s>{formatted}</s> : formatted}
                     </p>
                   </li>
                 );

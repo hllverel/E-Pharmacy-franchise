@@ -1,4 +1,4 @@
-import styles from './DeliveryRadios.module.css';
+import styles from "./DeliveryRadios.module.css";
 
 export default function DeliveryRadios({ register }) {
   return (
@@ -10,7 +10,7 @@ export default function DeliveryRadios({ register }) {
             type="radio"
             value="true"
             className={styles.input}
-            {...register('hasOwnDelivery')}
+            {...register("hasOwnDelivery")}
           />
           <span className={styles.text}>Yes</span>
         </label>
@@ -19,7 +19,7 @@ export default function DeliveryRadios({ register }) {
             type="radio"
             value="false"
             className={styles.input}
-            {...register('hasOwnDelivery')}
+            {...register("hasOwnDelivery")}
           />
           <span className={styles.text}>No</span>
         </label>

@@ -1,4 +1,4 @@
-import Joi from 'joi';
+import Joi from "joi";
 
 const phonePattern = /^\+?[0-9\s\-()]{7,20}$/;
 
@@ -9,7 +9,7 @@ export const createShopSchema = Joi.object({
   phone: Joi.string().pattern(phonePattern).required(),
   street: Joi.string().min(2).max(100).required(),
   city: Joi.string().min(2).max(60).required(),
-    zip: Joi.string().min(3).max(12).required(),
+  zip: Joi.string().min(3).max(12).required(),
   password: Joi.string().required(),
   hasOwnDelivery: Joi.boolean().required(),
 });

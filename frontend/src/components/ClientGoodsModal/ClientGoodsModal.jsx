@@ -1,28 +1,28 @@
-import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import toast from 'react-hot-toast';
-import Modal from '../Modal/Modal';
-import placeholder from '../../assets/images/product-placeholder.webp';
-import { getClientGoodsRequest } from '../../api/statistics';
-import { getErrorMessage } from '../../utils/getErrorMessage';
-import { formatMoney } from '../../utils/formatNumber';
-import { formatPrice } from '../../utils/formatPrice';
-import styles from './ClientGoodsModal.module.css';
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import toast from "react-hot-toast";
+import Modal from "../Modal/Modal";
+import placeholder from "../../assets/images/product-placeholder.webp";
+import { getClientGoodsRequest } from "../../api/statistics";
+import { getErrorMessage } from "../../utils/getErrorMessage";
+import { formatMoney } from "../../utils/formatNumber";
+import { formatPrice } from "../../utils/formatPrice";
+import styles from "./ClientGoodsModal.module.css";
 
 export default function ClientGoodsModal({ clientId, onClose }) {
-  const [state, setState] = useState({ status: 'loading', data: null });
+  const [state, setState] = useState({ status: "loading", data: null });
 
   useEffect(() => {
     let isCancelled = false;
 
     getClientGoodsRequest(clientId)
       .then((data) => {
-        if (!isCancelled) setState({ status: 'ready', data });
+        if (!isCancelled) setState({ status: "ready", data });
       })
       .catch((error) => {
         if (isCancelled) return;
         toast.error(getErrorMessage(error));
-        setState({ status: 'error', data: null });
+        setState({ status: "error", data: null });
       });
 
     return () => {
@@ -31,7 +31,7 @@ export default function ClientGoodsModal({ clientId, onClose }) {
   }, [clientId]);
 
   const renderContent = () => {
-    if (state.status === 'loading') {
+    if (state.status === "loading") {
       return (
         <p className={styles.message} role="status">
           Loading...
@@ -39,7 +39,7 @@ export default function ClientGoodsModal({ clientId, onClose }) {
       );
     }
 
-    if (state.status === 'error') {
+    if (state.status === "error") {
       return <p className={styles.message}>Could not load the goods.</p>;
     }
 
@@ -68,7 +68,10 @@ export default function ClientGoodsModal({ clientId, onClose }) {
           <ul className={styles.list}>
             {goods.map((good) => (
               <li key={good.productId}>
-                <Link to={`/medicine/${good.productId}`} className={styles.item}>
+                <Link
+                  to={`/medicine/${good.productId}`}
+                  className={styles.item}
+                >
                   <div className={styles.imageBox}>
                     <img
                       src={good.photo || placeholder}
@@ -82,9 +85,13 @@ export default function ClientGoodsModal({ clientId, onClose }) {
                   <div className={styles.itemInfo}>
                     <div className={styles.top}>
                       <p className={styles.itemName}>{good.name}</p>
-                      <p className={styles.itemDescription}>{good.description}</p>
+                      <p className={styles.itemDescription}>
+                        {good.description}
+                      </p>
                     </div>
-                    <p className={styles.itemPrice}>{formatPrice(good.price)}</p>
+                    <p className={styles.itemPrice}>
+                      {formatPrice(good.price)}
+                    </p>
                   </div>
                 </Link>
               </li>

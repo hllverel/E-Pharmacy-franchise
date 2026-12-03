@@ -31,7 +31,7 @@
   top: 31px;
   right: 20px;
   cursor: pointer;
-  stroke: var(--white)
+  stroke: var(--white);
 }
 
 .closeIcon {

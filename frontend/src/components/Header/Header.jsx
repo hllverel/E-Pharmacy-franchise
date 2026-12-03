@@ -1,12 +1,12 @@
-import { useState } from 'react';
-import { useDispatch, useSelector } from 'react-redux';
-import { logout } from '../../redux/auth/operations';
-import { selectIsLoggedIn } from '../../redux/auth/selectors';
-import Logo from '../Logo/Logo';
-import Icon from '../Icon/Icon';
-import Nav from '../Nav/Nav';
-import MobileMenu from '../MobileMenu/MobileMenu';
-import styles from './Header.module.css';
+import { useState } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { logout } from "../../redux/auth/operations";
+import { selectIsLoggedIn } from "../../redux/auth/selectors";
+import Logo from "../Logo/Logo";
+import Icon from "../Icon/Icon";
+import Nav from "../Nav/Nav";
+import MobileMenu from "../MobileMenu/MobileMenu";
+import styles from "./Header.module.css";
 
 export default function Header() {
   const dispatch = useDispatch();
@@ -41,14 +41,18 @@ export default function Header() {
             </button>
           </div> */}
 
-            <div className={styles.desktopNav}>
-    <Nav />
-  </div>
+          <div className={styles.desktopNav}>
+            <Nav />
+          </div>
 
-  <button type="button" className={styles.desktopLogout} onClick={handleLogout}>
-    Log out
-  </button>
-          
+          <button
+            type="button"
+            className={styles.desktopLogout}
+            onClick={handleLogout}
+          >
+            Log out
+          </button>
+
           <MobileMenu
             isOpen={isMenuOpen}
             onClose={() => setIsMenuOpen(false)}

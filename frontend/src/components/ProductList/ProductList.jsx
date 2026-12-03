@@ -1,5 +1,5 @@
-import ProductCard from '../ProductCard/ProductCard';
-import styles from './ProductList.module.css';
+import ProductCard from "../ProductCard/ProductCard";
+import styles from "./ProductList.module.css";
 
 export default function ProductList({
   products,
@@ -21,9 +21,9 @@ export default function ProductList({
   if (products.length === 0) {
     return (
       <p className={styles.message}>
-        {variant === 'store'
-          ? 'Your drug store is empty. Add medicine to get started.'
-          : 'No medicine found.'}
+        {variant === "store"
+          ? "Your drug store is empty. Add medicine to get started."
+          : "No medicine found."}
       </p>
     );
   }

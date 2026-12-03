@@ -1,7 +1,7 @@
-import { api } from './axiosInstance';
+import { api } from "./axiosInstance";
 
 export const getStatisticsRequest = async () => {
-  const { data } = await api.get('/statistics');
+  const { data } = await api.get("/statistics");
   return data.data;
 };
 

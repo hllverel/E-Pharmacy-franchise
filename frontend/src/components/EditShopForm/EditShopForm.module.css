@@ -1,7 +1,7 @@
 .form {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .grid {
@@ -25,18 +25,18 @@
 }
 
 @media (min-width: 768px) {
-    .form {
-        gap: 24px;
-    }
+  .form {
+    gap: 24px;
+  }
 
-    .grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px 14px;
-    }
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px 14px;
+  }
 
-    .button {
-      margin-top: 16px;
-      width: 167px;
-      height: 44px;
-    }
+  .button {
+    margin-top: 16px;
+    width: 167px;
+    height: 44px;
+  }
 }

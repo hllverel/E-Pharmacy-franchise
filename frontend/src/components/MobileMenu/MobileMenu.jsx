@@ -1,22 +1,22 @@
-import { useEffect } from 'react';
-import Icon from '../Icon/Icon';
-import Nav from '../Nav/Nav';
-import styles from './MobileMenu.module.css';
+import { useEffect } from "react";
+import Icon from "../Icon/Icon";
+import Nav from "../Nav/Nav";
+import styles from "./MobileMenu.module.css";
 
 export default function MobileMenu({ isOpen, onClose, onLogout }) {
   useEffect(() => {
     if (!isOpen) return;
 
     const handleKeyDown = (event) => {
-      if (event.key === 'Escape') onClose();
+      if (event.key === "Escape") onClose();
     };
 
-    document.addEventListener('keydown', handleKeyDown);
-    document.body.style.overflow = 'hidden';
+    document.addEventListener("keydown", handleKeyDown);
+    document.body.style.overflow = "hidden";
 
     return () => {
-      document.removeEventListener('keydown', handleKeyDown);
-      document.body.style.overflow = '';
+      document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = "";
     };
   }, [isOpen, onClose]);
 
@@ -24,7 +24,10 @@ export default function MobileMenu({ isOpen, onClose, onLogout }) {
 
   return (
     <div className={styles.backdrop} onClick={onClose}>
-      <aside className={styles.panel} onClick={(event) => event.stopPropagation()}>
+      <aside
+        className={styles.panel}
+        onClick={(event) => event.stopPropagation()}
+      >
         <button
           type="button"
           className={styles.close}

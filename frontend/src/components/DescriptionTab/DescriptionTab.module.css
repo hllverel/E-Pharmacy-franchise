@@ -1,9 +1,9 @@
 .description p {
-    color: #6a6a6f;
+  color: #6a6a6f;
 }
 
 @media (min-width: 768px) {
-    .description p {
-        line-height: 150%;
-    }
+  .description p {
+    line-height: 150%;
+  }
 }

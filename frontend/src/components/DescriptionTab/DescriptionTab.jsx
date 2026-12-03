@@ -1,10 +1,10 @@
-import styles from './DescriptionTab.module.css';
+import styles from "./DescriptionTab.module.css";
 
 const splitLabel = (paragraph) => {
-  const colonIndex = paragraph.slice(0, 60).lastIndexOf(':');
+  const colonIndex = paragraph.slice(0, 60).lastIndexOf(":");
 
   if (colonIndex === -1) {
-    return { label: '', text: paragraph };
+    return { label: "", text: paragraph };
   }
 
   return {
@@ -15,7 +15,7 @@ const splitLabel = (paragraph) => {
 
 export default function DescriptionTab({ description }) {
   const paragraphs = description
-    .split('\n')
+    .split("\n")
     .map((paragraph) => paragraph.trim())
     .filter(Boolean);
 

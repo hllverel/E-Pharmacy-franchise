@@ -1,6 +1,6 @@
-import { Navigate } from 'react-router-dom';
-import { useSelector } from 'react-redux';
-import { selectIsLoggedIn, selectShopId } from '../redux/auth/selectors';
+import { Navigate } from "react-router-dom";
+import { useSelector } from "react-redux";
+import { selectIsLoggedIn, selectShopId } from "../redux/auth/selectors";
 
 export default function PrivateRoute({ children, requireShop = true }) {
   const isLoggedIn = useSelector(selectIsLoggedIn);
