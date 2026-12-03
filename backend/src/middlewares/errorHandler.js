@@ -1,7 +1,7 @@
 import { isHttpError } from "http-errors";
 import multer from "multer";
 
-export const errorHandler = (err, req, res, next) => {
+export const errorHandler = (err, req, res, _next) => {
   if (isHttpError(err)) {
     return res.status(err.status).json({ message: err.message });
   }
