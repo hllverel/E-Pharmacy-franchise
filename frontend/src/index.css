@@ -93,10 +93,6 @@ input {
 }
 
 @media (min-width: 768px) {
-  /* body {
-    padding: 28px 32px;
-  } */
-
   main {
     padding: 0 32px 120px 32px;
   }
@@ -118,10 +114,6 @@ input {
 }
 
 @media (min-width: 1440px) {
-  /* body {
-    padding: 28px 128px;
-  } */
-
   main {
     padding: 0 100px 100px 100px;
   }

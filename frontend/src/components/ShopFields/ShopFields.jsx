@@ -35,7 +35,6 @@ export default function ShopFields({ register, errors }) {
       <FormInput
         label="Street address"
         placeholder="Enter text"
-        autoComplete="street-address"
         error={errors.street}
         registration={register('street')}
       />
