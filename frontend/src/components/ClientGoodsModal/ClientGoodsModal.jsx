@@ -80,8 +80,10 @@ export default function ClientGoodsModal({ clientId, onClose }) {
                     />
                   </div>
                   <div className={styles.itemInfo}>
-                    <p className={styles.itemName}>{good.name}</p>
-                    <p className={styles.itemDescription}>{good.description}</p>
+                    <div className={styles.top}>
+                      <p className={styles.itemName}>{good.name}</p>
+                      <p className={styles.itemDescription}>{good.description}</p>
+                    </div>
                     <p className={styles.itemPrice}>{formatPrice(good.price)}</p>
                   </div>
                 </Link>
