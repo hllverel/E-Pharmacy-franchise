@@ -20,6 +20,7 @@ export default function FilterPanel({
     <form className={styles.form} onSubmit={handleSubmit} role="search">
       <div className={styles.selectWrap}>
         <select
+          name="category"
           aria-label="Product category"
           value={category}
           onChange={(event) => setCategory(event.target.value)}
@@ -38,6 +39,7 @@ export default function FilterPanel({
       <div className={styles.searchWrap}>
         <input
           type="text"
+          name="search"
           aria-label="Search medicine"
           placeholder="Search medicine"
           value={search}
